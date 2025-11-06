@@ -1,0 +1,126 @@
+[
+  {
+    "id": 1,
+    "name": "35L Backpack",
+    "price": 999,
+    "category": "Bags",
+    "rating": 2.9,
+    "image": "https://www.jiomart.com/images/product/original/rvhvr730hn/cluci-trendy-35l-laptop-backpack-school-bag-for-girls-school-bag-for-kids-college-bag-for-girls-women-backpack-17-inch-black-product-images-orvhvr730hn-p610849001-0-202501081154.png?im=Resize=(420,420)"
+  },
+  {
+    "id": 2,
+    "name": "Mens Casual Shirt",
+    "price": 699,
+    "category": "Men's Clothing",
+    "rating": 4.3,
+    "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Silver Dragon Ring",
+    "price": 1299,
+    "category": "Jewellery",
+    "rating": 4.6,
+    "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Samsung Android TV",
+    "price": 5499,
+    "category": "Electronics",
+    "rating": 4.4,
+    "image": "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Bluetooth Earbuds",
+    "image": "https://phonokart.com/cdn/shop/files/TribeBlue1.jpg?v=1724054342",
+    "price": 999,
+    "category": "Electronics",
+    "rating": 4.3
+  },
+  {
+    "id": 11,
+    "name": "Men's Sneakers",
+    "image": "https://m.media-amazon.com/images/I/614aiM56siL._UY1000_.jpg",
+    "price": 2199,
+    "category": "Men's Clothing",
+    "rating": 4.2
+  },
+  {
+    "id": 12,
+    "name": "Women's Handbag",
+    "image": "https://www.jiomart.com/images/product/original/rvpbgcmdct/bft-prime-white-synthetic-leather-women-s-satchel-bag-ladies-purse-handbag-handheld-bag-sling-women-bags-product-images-rvpbgcmdct-0-202401120835.jpg?im=Resize=(500,630)",
+    "price": 1899,
+    "category": "Bags",
+    "rating": 4.0
+  },
+  {
+    "id": 13,
+    "name": "Silver Pendant Necklace",
+    "image": "https://i.ebayimg.com/images/g/9c8AAOSwE~9f9syC/s-l400.jpg",
+    "price": 899,
+    "category": "Jewellery",
+    "rating": 4.5
+  },
+  {
+    "id": 14,
+    "name": "Wireless Keyboard",
+    "image": "https://m.media-amazon.com/images/I/71ibyLTGQ3L._UF894,1000_QL80_.jpg",
+    "price": 1450,
+    "category": "Electronics",
+    "rating": 4.0
+  },
+  {
+    "id": 15,
+    "name": "Analog Wrist Watch",
+    "image": "https://www.sonatawatches.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw5ddc0e28/images/Fastrack/Catalog/3273NM01_1.jpg?sw=600&sh=600",
+    "price": 1999,
+    "category": "Jewellery",
+    "rating": 3.6
+  },
+  {
+    "id": 15,
+    "name": "iPhone 16 pro Max",
+    "image": "https://m.media-amazon.com/images/I/512VTyoIjaL._UF1000,1000_QL80_.jpg",
+    "price": 133599,
+    "category": "Electronics",
+    "rating": 3.6
+  },
+  {
+    "id": 15,
+    "name": "Sunglass",
+    "image": "https://m.media-amazon.com/images/I/51OQ3sPBAsL._UY1100_.jpg",
+    "price": 400,
+    "category": "Jewellery",
+    "rating": 3.6
+  },
+  {
+    "id": 15,
+    "name": "Washing Machine",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/in/ww90dg6u24astl/gallery/in-ww6000d-529739-529739-ww90dg6u24astl-544511169?$684_547_PNG$",
+    "price": 21999,
+    "category": "Electronics",
+    "rating": 3.6
+  },
+  
+  {
+    "id": 15,
+    "name": "Brown trousers",
+    "image": "https://assets.ajio.com/medias/sys_master/root/20240316/c0fB/65f4ac1016fd2c6e6a618725/-473Wx593H-467171561-brown-MODEL.jpg",
+    "price": 599,
+    "category": "Men's Clothing",
+    "rating": 3.6
+  },
+  
+  {
+    "id": 15,
+    "name": "Soundcore Earbuds",
+    "image": "https://m.media-amazon.com/images/I/21bYv8li5iL._SS200_.jpg",
+    "price": 5999,
+    "category": "Electronics",
+    "rating": 3.6
+  }
+  
+  
+]
